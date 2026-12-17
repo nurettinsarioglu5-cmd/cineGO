@@ -1,0 +1,218 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111827;
+    color: white;
+}
+
+header {
+    background-color: #1f2937;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: #facc15;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #facc15;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+#movieList {
+    background-color: #1f2937;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+
+
+
+
+#movieList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+#movieList article {
+    background-color: #374151;
+    padding: 15px;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+#movieList article:hover {
+    transform: translateY(-5px);
+}
+
+#movieList img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+#movieList h3 {
+    color: #facc15;
+    margin-bottom: 10px;
+}
+
+#movieList p {
+    margin-top: 5px;
+    color: #d1d5db;
+}
+
+
+
+
+
+/* Genel sayfa düzeni */
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    margin: 0;
+}
+
+main {
+    padding: 30px;
+}
+
+header {
+    background: #1f2937;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: #facc15;
+    font-size: 35px;
+}
+
+/* Menü ve butonlar */
+nav {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    background: #facc15;
+    color: #111827;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Arama ve filtreler */
+input, select {
+    padding: 12px;
+    border-radius: 7px;
+    border: 1px solid #4b5563;
+    margin: 8px 0 15px;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Film kartları */
+#cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 22px;
+    margin-top: 20px;
+}
+
+#cards .col {
+    min-width: 0;
+}
+
+#cards .card {
+    height: 100%;
+    overflow: hidden;
+    background: #1f2937;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+#cards .card:hover {
+    transform: translateY(-5px);
+}
+
+#cards .poster {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+#cards .card-body {
+    padding: 15px;
+}
+
+#cards .card-title {
+    color: #facc15;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#cards p {
+    color: #d1d5db;
+}
+
+#cards button {
+    margin-top: 10px;
+}
+
+/* Detay penceresi */
+dialog {
+    background: #1f2937;
+    color: white;
+    border: 1px solid #4b5563;
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 450px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+#detail-image {
+    max-width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+}

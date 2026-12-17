@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineGo - Film ve Dizi Keşfet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#141724">
+</head>
+
+<body>
+    <header>
+        <h1>🎬 CineGo</h1>
+        <p>Film ve dizileri keşfet!</p>
+        <p id="connection">Bağlantı kontrol ediliyor...</p>
+        <button id="install" hidden>Uygulamayı yükle</button>
+    </header>
+
+    <main>
+        <nav>
+            <button id="discover" type="button">Keşfet</button>
+            <button id="favorites" type="button">♥ Favoriler (<span id="count">0</span>)</button>
+        </nav>
+
+        <section>
+            <label for="search">Film veya dizi ara</label>
+            <input id="search" type="text" placeholder="Başlık yaz...">
+
+            <label for="kind">Tür</label>
+            <select id="kind">
+                <option value="all">Tümü</option>
+                <option value="Dizi">Diziler</option>
+                <option value="Film">Filmler</option>
+            </select>
+
+            <label for="sort">Sıralama</label>
+            <select id="sort">
+                <option value="default">Katalog</option>
+                <option value="az">A–Z</option>
+                <option value="year">En yeni</option>
+            </select>
+        </section>
+
+        <div>
+            <h2 id="heading">Keşfet</h2>
+            <button id="refresh" type="button">Yenile</button>
+        </div>
+
+        <p id="status" role="status" aria-live="polite">
+            Veriler bekleniyor...
+        </p>
+
+        <section id="cards"></section>
+
+        <button id="more" type="button" hidden>
+            Daha fazla göster
+        </button>
+
+        <dialog id="detail">
+            <div>
+                <h2 id="detail-title"></h2>
+                <form method="dialog">
+                    <button type="submit">Kapat ×</button>
+                </form>
+            </div>
+            <img id="detail-image" src="icons/icon-192.png" alt="">
+            <p id="detail-meta"></p>
+            <p id="detail-description"></p>
+            <a id="detail-source" target="_blank"
+               rel="noopener noreferrer">Kaynağı görüntüle</a>
+        </dialog>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
